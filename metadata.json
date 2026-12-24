@@ -1,0 +1,6 @@
+{
+  "name": "Majan Kitchen — QR Menu & Ordering",
+  "description": "Bilingual Arabic/English mobile-first restaurant QR menu, WhatsApp ordering, table QR code manager, and admin dashboard powered by Cloudflare Pages Functions and KV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
